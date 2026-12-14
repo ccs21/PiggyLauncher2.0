@@ -33,9 +33,17 @@ Upgrading from Piggy Launcher Classic migrates your library and settings. If a R
 
 ## Piggy Launcher A for Android
 
-The same themes on Android: a free, ad-free home launcher and emulator frontend for phones and retro handhelds, with dual-screen support for the Retroid Pocket Duo.
+The same themes on Android: a free, ad-free home launcher and emulator frontend for phones and retro handhelds.
 
 [![Piggy Launcher A on Android](images/android-wheel.jpg)](https://play.google.com/store/apps/details?id=com.piggylauncher.android)
+
+### Dual screen on the Retroid Pocket Duo Lite
+
+Piggy Launcher A supports the dual screens of the **Retroid Pocket Duo Lite**. The top screen is your game console home, and the lower touch screen shows four pages: game info for the selected game, a system monitor (CPU, GPU, memory, temperature, storage, battery), an app drawer and quick settings. Turn it on in Settings.
+
+| Game info | System monitor |
+| --- | --- |
+| ![Piggy Launcher A on the Retroid Pocket Duo Lite: game info on the lower screen](images/android-duo-info.jpg) | ![Piggy Launcher A on the Retroid Pocket Duo Lite: system monitor on the lower screen](images/android-duo-monitor.jpg) |
 
 [Get it on Google Play](https://play.google.com/store/apps/details?id=com.piggylauncher.android) · [Android page](https://piggylauncher2.dothome.co.kr/android-en.html)
 
@@ -71,7 +79,7 @@ Windows 64비트에서 [최신 릴리즈](https://github.com/ccs21/PiggyLauncher
 
 Classic에서 업그레이드하면 기존 라이브러리와 설정을 옮깁니다. ROM 폴더에 `gamelist.xml`이 있으면 검증해 그대로 쓰거나, 백업 후 Classic JSON 목록을 새 XML로 바꿀지 고를 수 있습니다. 설치 폴더 밖의 게임·ROM 파일은 옮기지 않습니다. 중요한 개인 데이터는 업데이트 전에 따로 백업해 두세요.
 
-안드로이드판 [피기런처A](https://play.google.com/store/apps/details?id=com.piggylauncher.android)도 Google Play에서 무료로 받을 수 있습니다.
+안드로이드판 [피기런처A](https://play.google.com/store/apps/details?id=com.piggylauncher.android)도 Google Play에서 무료로 받을 수 있습니다. **레트로이드 포켓 듀오 라이트**의 듀얼스크린을 지원해, 위 화면은 홈, 아래 터치 화면은 게임 정보·시스템 모니터·앱 서랍·퀵 설정 4페이지로 씁니다.
 
 Google 로그인은 런처 계정과 후원자 확인에만 쓰이며 Steam·Epic Games·GOG·STOVE 로그인과는 별개입니다. 후원: [국내](https://smartstore.naver.com/retrogboy/products/11971195682) · [해외](https://ko-fi.com/retrogboy). 후원자 확인에는 런처의 Google 로그인과 같은 이메일을 써 주세요. 버그 제보 때 비밀번호와 인증 코드는 보내지 마세요.
 
@@ -93,7 +101,7 @@ Windows 64 ビットで[最新リリース](https://github.com/ccs21/PiggyLaunch
 
 Classic から更新するとライブラリーと設定を移行します。ROM フォルダーに既存の `gamelist.xml` がある場合、検証してそのまま使うか、バックアップして Classic の JSON 一覧を新しい XML に変換するか選べます。更新前に重要な個人データを別途バックアップしてください。
 
-Android 版の [Piggy Launcher A](https://play.google.com/store/apps/details?id=com.piggylauncher.android) も Google Play で無料配信中です。
+Android 版の [Piggy Launcher A](https://play.google.com/store/apps/details?id=com.piggylauncher.android) も Google Play で無料配信中です。**Retroid Pocket Duo Lite** のデュアルスクリーンに対応し、上画面はホーム、下のタッチ画面はゲーム情報・システムモニター・アプリドロワー・クイック設定の 4 ページとして使えます。
 
 Google ログインはランチャーのアカウントと支援者確認にのみ使い、Steam などのログインとは別です。支援: [Ko-fi](https://ko-fi.com/retrogboy)。不具合報告にパスワードや認証コードは送らないでください。
 
